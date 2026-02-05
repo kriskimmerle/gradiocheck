@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "gradiocheck"
+version = "0.1.0"
+description = "Gradio & Streamlit App Security Auditor — static analysis for ML web app security issues"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Kris Kimmerle", email = "kris@kriskimmerle.com"},
+]
+keywords = [
+    "gradio", "streamlit", "security", "audit", "machine-learning",
+    "web-app", "ssrf", "file-traversal", "static-analysis",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/kriskimmerle/gradiocheck"
+Repository = "https://github.com/kriskimmerle/gradiocheck"
+Issues = "https://github.com/kriskimmerle/gradiocheck/issues"
+
+[project.scripts]
+gradiocheck = "gradiocheck:main"
